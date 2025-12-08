@@ -1,0 +1,28 @@
+using system
+abstreact class device 
+{
+    public abstract void start();
+    public void showBrand();
+    {
+        Console.WhiteLine("Brand:Generic Device");
+    }
+}
+class SmartPhone : Device
+{
+    public override void star()
+    {
+        Console.WriteLine("SmartPhone is starting...");
+    }
+}
+class program
+
+{
+    static void Main()
+    {
+        SmartPhone myphone= new smartPhone();
+
+        myPhone.Start();
+        myPhone.ShowBrand();
+
+    }
+}
