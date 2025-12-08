@@ -1,0 +1,45 @@
+
+using system;
+abstract class Shape 
+{
+    public abstract double GetArea():
+}
+class Rectangle :Shape
+{
+    double width, height;
+
+    public Rectangle(double w, double h)
+    {
+        Width = w;
+        height = h;
+    }
+    public override double GetArea()
+    {
+        return width * height;
+    }
+}
+class circle : Shape 
+{
+     double radius;
+
+     public Circle(double r)
+     {
+        radius = r;
+     }
+     public override double GetArea()
+     {
+        return Math.PI * radius * radius;
+
+     }
+}
+class program
+{
+    static void Main()
+    {
+        Rectangle rect = new Rectangle (5,3);
+        circle circle = new Circle(4);
+
+        Console.WriteLine("Rectangle Area:"+ rect.GetArea());
+        Console.WriteLine("Circle Area:"+ circle.GetArea());
+    }
+}
